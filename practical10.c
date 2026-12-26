@@ -4,6 +4,7 @@
 int main()
 {
 int i,a;
+
 printf("\nEnter The Number : ");
 scanf("%d",&a);
 for(i=a;i>=1;i--)
